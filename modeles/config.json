@@ -1,0 +1,11 @@
+{
+  "alpha": 0.7,
+  "fusion": "somme pondérée de similarités cosinus après z-score par requête (alpha = poids de l'image)",
+  "recherche_image": "CLIP ViT-B/32 (image), cosinus, 919 produits",
+  "recherche_texte": "TF-IDF caractères (char_wb, 2-4 grammes), cosinus, 1382 produits",
+  "recherche_combinee": "CLIP image + TF-IDF caractères, 919 produits (image ET titre)",
+  "clip_model": "openai/clip-vit-base-patch32",
+  "pretraitement_image": "resize_pad 224x224 fond blanc, puis CLIPProcessor (voir moteur_recherche.py)",
+  "n_catalogue": 1382,
+  "n_images": 919
+}
